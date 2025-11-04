@@ -222,7 +222,9 @@ public class ProductServiceImpl implements ProductService {
 		DBUtil.closeConnection(rs);
 
 		return products;
-	}
+	} 
+	
+	
 
 	@Override
 	public List<ProductBean> getAllProductsByType(String type) {
